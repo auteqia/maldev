@@ -51,6 +51,24 @@
     <ClCompile Include="Thread-Hijacking\Early-Bird-APC-Injection.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="AMSI\Bypass-direct-syscall.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DLL-Injection\dll-loader.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Shellcode-Injection\SeatBelt-loader.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TLS-Callbacks\TLS.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Section-View-Mapping\section-view-mapping.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Section-View-Mapping\test.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="01-Payload-placement\resource\calc.bin">
